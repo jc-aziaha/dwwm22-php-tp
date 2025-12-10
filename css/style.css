@@ -1,0 +1,45 @@
+body
+{
+  color: black;
+  width:90%;
+  margin: auto;
+  font-family: 'Poppins', sans-serif;
+}
+
+h1
+{
+  font-variant: small-caps;
+  color: blue;
+  text-align:center;
+}
+
+h2 
+{ 
+  color: blue; 
+}
+
+h3 
+{
+  color: rgb(8, 12, 142); 
+}
+
+pre
+{
+  border: solid thin #000;
+  background-color: #eee;
+}
+
+kbd, .remarque
+{
+  color: red;
+}
+
+.centre
+{
+  text-align:center;
+}
+
+.retour 
+{
+  border: 1px solid rgba(0, 0, 0, 0.771);
+}
